@@ -507,6 +507,8 @@
 1a.ns.ozer.im
 1and1-dns.de
 1aokyqx0.com
+1aviii.89-13.co.uk
+1aviii3.89-13.co.uk
 1b.ns.ozer.im
 1b1c907ae99c3b6b9266591365201738.top
 1b2aca9d-6852-45a7-bd7b-771a70fde2b7.fast-cdn.cc
@@ -2583,6 +2585,7 @@ baxtri.ru
 bay15s.com
 bazar.jojeh.info
 bazooki-infra.dev
+bb.ew-n.xyz
 bbbbb.men
 bcloudv.com
 bcohqwqmvyioqg.xyz
@@ -4809,6 +4812,7 @@ dataroomproxy.xyz
 datatech.icu
 datatowers.net
 dated.cc
+datumproxy.com
 daverotaquio.net
 daviddoesntmogaastik.com
 dawninternet.com
@@ -4950,6 +4954,7 @@ dev.gonnadive.com
 dev.sailforeducation.org
 dev.vetka.rest
 dev2.vetka.rest
+devbyproxy.com
 developer.mipysq.ir
 devpn.org
 dew.ashwren.xyz
@@ -5407,6 +5412,7 @@ dns.druta.me
 dns.dualhosting.eu
 dns.dugi.io.vn
 dns.dumk.in
+dns.dundns.eu
 dns.duvy.me
 dns.dyn1.de
 dns.dynx.pro
@@ -8531,6 +8537,7 @@ gfr6dtyj.ipv64.net
 gfwoff.org
 gfwvip.com
 gfwvpn.com
+gglawvpn.com
 ggsd.easterndns.com
 ggyamrcb.com
 ghadrboland.ir
@@ -8780,10 +8787,13 @@ great.cipservice.co.uk
 greatdeal.cc
 greatestfreeproxy.com
 greatfirevpn.app
+greatfirevpn.biz
 greatfirevpn.cloud
 greatfirevpn.club
 greatfirevpn.com
 greatfirevpn.info
+greatfirevpn.tech
+greatfirevpn.vip
 greatfirevpn.work
 greatideasforlife.lol
 green2.jnraptor.net
@@ -8911,6 +8921,7 @@ gytzedhbi.ipv64.net
 gztech.me
 gzyabio.cn
 h-vpn.org
+h.alipo10.ir
 h.gjrick.tw
 h.ra3.in
 h0w.cc
@@ -9078,6 +9089,7 @@ help.helps.help
 help.meow0.co.uk
 help.vantagestrategy.com.au
 helphideme.com
+helpmecheckthisout.help
 helpmecheckthisout.help.cdn.cloudflare.net
 helpmehide.net
 helps.help
@@ -10059,6 +10071,7 @@ ir.gnutella2.info
 ir.grasic.info
 ir.groundfloorsolutions.co.uk
 ir.grumpyoldmen.info
+ir.gta.cx
 ir.gung-ho.co.uk
 ir.jojeh.info
 ir.konstruktion.co.uk
@@ -10086,6 +10099,7 @@ ir.simpleelegance-us.info
 ir.speed.finecooking.info
 ir.strawberrybarn.co.uk
 ir.strobox.info
+ir.tovel.cl
 ir.vanitydomain.co.uk
 ir.xeonxu.info
 ir.xn--ds-bja.info
@@ -10104,6 +10118,7 @@ irgrdns.nullapp.xyz
 iriczcsx.com
 irl.firemedia.digital
 irluxcars.site
+irn.gta.cx
 iro.varfootball2.co.uk
 irogallery.golgoli1.co.uk
 iron-dot-cobalt-antenna-219709.appspot.com
@@ -10655,6 +10670,7 @@ khaje-hafez-shirazi.logmanfi.info
 khajujawegifwqaiugwa.tcp64.de
 khal33.me
 khalije-ta-abad-fars.ir.pugfhtrdyted.info
+khamenei.ir.handmadeisf.ir
 khanacademy.mom
 khanacademy.mom.cdn.cloudflare.net
 khanda-makoni.lolauth.info
@@ -10663,6 +10679,7 @@ khandeliants-vps.duckdns.org
 khare-gol.golabkashan.info
 khaste.delroba.co.uk
 khaterate.2nafare.info
+khh2.bogod.ir
 khiar.telbet.app
 khimki.cloudns.be
 khobi-alhamdolelah.ebimarh.info
@@ -11448,6 +11465,7 @@ ll6j.ir.ir.ir.meli-n12.info
 lleafyyfr.xyz
 llg01.com
 lllllk.iraj.trsr57d.co.uk
+llvpn.sbs
 lmaozev.0rg.us
 lml2vipaff01.cc
 lml2vipaff04.cc
@@ -11898,6 +11916,7 @@ mehide.org
 mehmetgayalo.southern.com.my
 meimeivpn.com
 mekilavo.hair
+meli2.irani-erd.co.uk
 melii.ir.meli-n13.info
 melisatea.com
 mellowtel-bucket.s3.us-east-1.amazonaws.com
@@ -12054,6 +12073,7 @@ mmyfwcygc.com
 mnqwscym.com
 mnsvless.ikwb.com
 mo.heo.u1.gof.so.5g.k.505-808-404-202.ir
+mo.hermesss.de5.net
 moacity.com
 moamao.shop
 moatar.golabkashan.info
@@ -12276,6 +12296,7 @@ mtkidjkn.com
 mtp.webvirt.cloud
 mtpr.telehelp.top
 mtpro.xyz
+mtproto.online
 mtproxy.mom
 mtproxygram.lol
 mtviewbaptist.org
@@ -12454,6 +12475,7 @@ n.3363.net
 n.5201344.xyz
 n.schoology.lat
 n0.eu
+n391810.tidalcache.com
 n5.lsasss.com
 n5s.ir.meli-n13.info
 n6688.ir.ir.ir.meli-n12.info
@@ -12542,6 +12564,7 @@ ncdsb.netlify.app
 ncheckout.com
 ncwcbfi.cn
 nd.lgprk.com
+nda-vpn.com
 ndaccount.com
 ndcfuvr.ipv64.net
 ndmsibem.com
@@ -13309,6 +13332,7 @@ outlinekeys.com
 outlinevpn.space
 outsideproxy-2-9f1b1809ba7c1b7a.elb.us-east-1.amazonaws.com
 outsourcers4.biz
+over.telehelp.top
 overcloaked.atamanco.eu
 overcloaked.was-on-decayeds-island.xyz
 overplay.net
@@ -13981,6 +14005,7 @@ pronyx.ru
 proof.major.archanet.org
 propagationvpn.xyz
 proportiongrass.org
+propro-high.de5.net
 prosox.io
 prostovpn.org
 prostudyhabits.co
@@ -14118,6 +14143,7 @@ proxy5.net
 proxy5.startpage.com
 proxy62.com
 proxyadult.org
+proxyagent.xyz
 proxyan.net
 proxyapi.pot8o.dev
 proxyarab.com
@@ -14413,6 +14439,7 @@ qandoria.ru
 qarion.ru
 qarlovim.hair
 qasfmp.com
+qavi22.petros-e.co.uk
 qavrenio.ru
 qaxwjqdo.com
 qaz.tw
@@ -14601,6 +14628,7 @@ raga84.mosswren.vip
 rahavard365.co
 raidnas.xyz
 rain.lavazemi2.co.uk
+rain.mur-mur.cv
 rain.paperteapot.com
 rainforest.lol
 raininglondon.com
@@ -15744,6 +15772,7 @@ snipermixer.com
 snookerwood.org
 snowfinchlodge.com
 snowproxy.com
+soaqsiul6fe4.contigolibre.com
 soax.com
 socchanpxy.f5.si
 social-welfare.us
@@ -17290,6 +17319,7 @@ ure.best
 urgencymile.com
 urial.karrozzin.cloud-ip.cc
 url10.org
+urn5.bogod.ir
 urology.wiki
 us-ash-w-f-1.nashkan.net
 us-browse.startpage.com
@@ -17742,6 +17772,7 @@ vortexgasket.com
 vortexvpn.me
 vortexwolf.com
 vortino.ru
+vothernyasobachka.duckdns.org
 vova.loan
 vovale.px.i81.ru
 vovbap.com
