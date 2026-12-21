@@ -23,6 +23,7 @@
 084899.cn
 0867.ir.meli-n13.info
 08kj.ir.ir.ir.meli-n12.info
+0974gv.ir.ir.ir.meli-n12.info
 098th189h98fh892.online
 09gn1v92.com
 09vpn.com
@@ -791,6 +792,7 @@
 44.cactostel.site
 443888.xyz
 445bc502a552ca3646f5505ac6b8f0cd6d2541de.com
+4475.masi.ir.he6fhd.ru
 45-33-113-218.ip.linodeusercontent.com
 45.32.17.58.vultrusercontent.com
 45543.khsonthespot.com
@@ -1482,6 +1484,7 @@ adblock.freeddns.org
 adblock.indianets.net
 adblock.krctech.dev
 adblock.leenit.kr
+adblock.mask.ad
 adblock.mydns.network
 adblock.renedis.nl
 adblocker.institutobancario.edu.mx
@@ -1514,6 +1517,7 @@ adfreemb.duckdns.org
 adfreeproxy.com
 adg-home.duckdns.org
 adg-nl.h4nt3r.com
+adg-s1.delton.site
 adg-s2.delton.site
 adg-s3.delton.site
 adg.041312.xyz
@@ -1540,6 +1544,7 @@ adg.spacework.com.mx
 adg.tshost.no
 adg.twilightparadox.com
 adg.yybyy.wiki
+adg1.minhtuan.name.vn
 adg5yvi.ngatngay.net
 adgaurd.kazhdom.ir
 adgaurd.lingmont.net
@@ -1566,6 +1571,7 @@ adguard-vn2.cloudmini.net
 adguard-vpn.cc
 adguard-vpn.com
 adguard-vpn.online
+adguard.0325.ru
 adguard.134514.xyz
 adguard.19151120.xyz
 adguard.aa4.co.uk
@@ -1628,6 +1634,7 @@ adguard.exium.net
 adguard.ext.devkon.org
 adguard.eyadmojahed.ddnsgeek.com
 adguard.fam-rodenburg.nl
+adguard.fraiss-kollmanitsch.at
 adguard.frece.de
 adguard.gambini.org
 adguard.gattow.com
@@ -1669,6 +1676,7 @@ adguard.laurenlaufman.com
 adguard.lege.despagne.net
 adguard.llf520.dpdns.org
 adguard.londonwebnerd.cloud
+adguard.lubchenkoys.ru
 adguard.lucarius.nl
 adguard.maison.gifino.fr
 adguard.manmademagic.com
@@ -2619,6 +2627,7 @@ azzico.com
 azzico.pw
 b-dns.se
 b-ii.com
+b-telega.shop
 b.cpfrx.info
 b.jtt.ink
 b0ac15e151420f6dc473-72e85853250626f809e7d6f166ccb9a7.ssl.cf6.rackcdn.com
@@ -3258,6 +3267,7 @@ bloomlake.dornavolt.com
 bloomphigravity.com
 bloomvulture.com
 bloquer.fr
+blu.zibayibaten.ir
 bluedns.xyz
 bluegray.us
 blueish4.com
@@ -3905,7 +3915,9 @@ cheesepizza.undo.it
 cheesestorecedarhurst.com
 cherry.brenktech.com
 cherrylark.heronglade.space
+cherrystone.valencaroast.com
 chester.run
+chetko.space
 chetoes.info.north-kazakhstan.su.cdn.cloudflare.net
 chevpn.com
 cheyenne.overwrap.phthisic.teleseryeme.com
@@ -4228,6 +4240,7 @@ connecttossowin.com
 consignvpn.xyz
 consistencyvpn.xyz
 consumervpn.trendmicro.com
+contact.40spb.uk
 contassh.com
 contentabc.com
 contentboost.click
@@ -5371,6 +5384,8 @@ dns-cache2.switch.ch
 dns-cybersec.nordthreatprotection.com
 dns-family.adguard.com
 dns-family.esegece.com
+dns-filter.fmt-2.serverforge.org
+dns-filter.serverforge.org
 dns-fr-psv1.cloudsides.com
 dns-fra.imo.im
 dns-free.link
@@ -5463,6 +5478,7 @@ dns.akuma-labs.duckdns.org
 dns.albony.xyz
 dns.alekberg.net
 dns.aliyun.com
+dns.alkhateb.de
 dns.alloxr.info
 dns.almir1904.eu
 dns.alvosec.com
@@ -5627,6 +5643,7 @@ dns.dekedin.me
 dns.deldown.de
 dns.deltain.ru
 dns.demon-inc.tw
+dns.deuzenne.net
 dns.dev-umbrellagov.com
 dns.dewei.dev
 dns.dgea.fr
@@ -6165,6 +6182,7 @@ dns.rewire.bd
 dns.reytech.web.id
 dns.rgnv.dev
 dns.rhscz.eu
+dns.rhz.bid
 dns.rin.sh
 dns.rinux.win
 dns.rjls.me
@@ -8197,6 +8215,7 @@ finalbreaths.xyz
 finalgo.app
 finalgo.dev
 finch.heronglade.space
+finch.kelpmoor.xyz
 finchvpn.com
 find.registration.abrdns.com
 finderkeep.pages.dev
@@ -8785,8 +8804,11 @@ genmirror.com
 genscorp.es
 geo-learning.halfwaythere.ca
 geo.keepsolidcdn.com
+geo.metryislife.bostoncareercounselor.com
 geographyles.com
 geoguessr.lol
+geom.etryislife.bostoncareercounselor.com
+geometry.islife.bostoncareercounselor.com
 geometrycalculatorhelprvhs.college
 geometryis.life.bostoncareercounselor.com
 geonix.com
@@ -8900,6 +8922,8 @@ gigya.wqwfhjkk.ipv64.net
 gillsonse.com
 ginger.kelpmoor.xyz
 gingerbread.design
+gingerfern.valencaroast.com
+gingerpetal.brenktech.com
 ginnungagap.rabenhain.net
 gipvpn.com
 gishniz.shambelile.co.uk
@@ -9342,6 +9366,7 @@ happydata.info
 happykuailian.com
 happykuailian.net
 harbor-lane-bistro.com
+harbor.valencaroast.com
 harborwinter.paperteapot.com
 harborwinter.velvetwindow.cc
 hardenglish.buzz
@@ -12292,6 +12317,7 @@ mathi.slife.bostoncareercounselor.com
 mathis.life.bostoncareercounselor.com
 mathisawesome.lol
 mathisinteresting.itafricagroup.com
+mathisli.fe.bostoncareercounselor.com
 mathisreallyfun.org
 mathisveryfun.theworkpc.com
 mathlearning.tech
@@ -13097,6 +13123,7 @@ naznazi.co.uk
 ncdsb.netlify.app
 ncheckout.com
 ncwcbfi.cn
+nd.knnomsk.ru
 nd.lgprk.com
 nda-vpn.com
 ndaccount.com
@@ -13208,6 +13235,7 @@ newvorod.cactostel.site
 newvpn.cc
 newvpn.help
 newwaggish.com
+newyears.brg2.xyz
 newyorkps.org
 nexaclouda.com
 nexacloudb.com
@@ -13774,6 +13802,7 @@ onyc-smallpp.global.ssl.fastly.net
 onyx.paperteapot.com
 onyx.silkgalaxy.click
 onyx7.com
+onyxfalcon.brenktech.com
 oo0px.ir.ir.ir.meli-n12.info
 oo4eetltmoq47v.online
 oodhx.ir.ir.ir.meli-n12.info
@@ -13847,6 +13876,7 @@ orbit.bio.xand.es
 orbit.brenktech.com
 orbit.craft.kuede.info
 orbitbasalt.com
+orbitdune.valencaroast.com
 orbitly.s3.eu-central-1.amazonaws.com
 orbitlyapp.com
 orbitqgr7v.info
@@ -13894,6 +13924,7 @@ otownwiki.online
 otter.ashwren.xyz
 ottercedar.paperteapot.com
 ottercedar.velvetwindow.cc
+otterfern.brenktech.com
 otterglow.sorrelbay.xyz
 ouer.cc
 ourip.info
@@ -14237,6 +14268,7 @@ pine.heronglade.space
 pine.kestrobyte.com
 pine.velvetwindow.cc
 pineappled.org
+pinelake.paperteapot.com
 pinemeadow.paperteapot.com
 pinepath.paperteapot.com
 pineridge.paperteapot.com
@@ -14953,6 +14985,7 @@ prvd.world
 prx.ksf.qzz.io
 prxtg.top
 ps1.modr.club
+psecurly-by-void.bostoncareercounselor.com
 psifa.com
 psiphon.ca
 psiphon3.com
@@ -15940,6 +15973,7 @@ sci.add.countyohio.info
 sci.enceislife.bostoncareercounselor.com
 sci.grid.patlacroix.com
 scie.nceislife.bostoncareercounselor.com
+scien.ceislife.bostoncareercounselor.com
 science.dawuiiwauidwahyuiwahuioqwd.site
 science.mathforkids.buzz
 science.mathforkids.buzz.cdn.cloudflare.net
@@ -15999,6 +16033,7 @@ searxng.rcxpony.name
 seb-likes-men.klinikkenoj.dk
 sec-tunnel.com
 sec.iamninja.ru
+secdnsencr.duckdns.org
 secend-co.8keymond.site
 secretbrowser.net
 secrethifixie.com
@@ -16813,6 +16848,7 @@ stopcensoring.me
 storagexx.space
 storefront.ink
 storkswift.com
+storm.brenktech.com
 stormlaurel.heronglade.space
 stormnighter.com
 stormproxies.com
@@ -17087,6 +17123,7 @@ t-kuailian.com.cn
 t.dorvaz.ir
 t.lifestylethailand.com
 t.meow-network.com
+t.sibvpn.com
 t.yuhui.eu.org
 t1.lava-pro.ru
 t11-b.app
@@ -17220,6 +17257,7 @@ teranhavaei.charkhofalak.info
 terbium-46q.pages.dev
 terbium.top
 terbiumon.top
+terial.nofex-co.info
 termsnal.co.uk
 teslacoils.org.uk
 tess.sr3z.com
@@ -17291,6 +17329,7 @@ thakkali.teej.xyz
 thankvpn.com
 thanos.pleumkungz.com
 thanostheoldgrapeguy.lbry.ru
+thatswhattheywantyoutothink.bostoncareercounselor.com
 the-cloak.com
 the-social-proxy.com
 the.simplecharity.com
@@ -17383,6 +17422,7 @@ tiar.app
 tiarap.org
 tickets.blackbearshow.com
 tide.kelpmoor.xyz
+tide.sorrelbay.xyz
 tide.valencaroast.com
 tienpham.id.vn
 tierbase3.fra1.cdn.digitaloceanspaces.com
@@ -17519,6 +17559,7 @@ top.fastprx.top
 top.mishutkin.click
 top10vpn.com
 top10vpnapp.com
+topaz.kelpmoor.xyz
 topcenter.one
 topic.craft.prazerdiario.com
 topic.know.ticpu.net
@@ -18344,6 +18385,7 @@ vasle-sho-binam.ebimarh.info
 vasle.goooalir.co.uk
 vastelo.ru
 vastino.ru
+vasya-dns.duckdns.org
 vasya-sad.px.i81.ru
 vaultmint.cfd
 vbox-proxy.netlify.app
@@ -19593,6 +19635,7 @@ www78-62-184-9.ir
 wwwportal.app.dontdrinkthekoolaid.duckdns.org
 wwwportal.dontdrinkthekoolaid.duckdns.org
 wwww-mmmm-1424.easterndns.com
+wwww.o.bostoncareercounselor.com
 wxxs290.com
 wycloudjs.com
 wyrhub.xyz
