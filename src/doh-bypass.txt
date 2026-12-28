@@ -4342,6 +4342,7 @@ cosmos.brenktech.com
 cosmos.kelpmoor.xyz
 cosmostide.com
 cotst.goalir.co.uk
+counttimes.online
 couplesow.com
 course.graph.mulcahy.info
 course.music.sbindy.com
@@ -6845,6 +6846,7 @@ doh.nexen.cloud
 doh.nic.lv
 doh.niyawe.de
 doh.ntu.ssooss.win
+doh.nudns.com
 doh.nukys.ca
 doh.oco-lae.my.id
 doh.opzmdns.pp.ua
@@ -10122,6 +10124,7 @@ httpdns.platform.dbankcloud.cn
 httpdns.platform.dbankcloud.com
 httpdns.pro
 httpdns.push.oppomobile.com
+httpdns.seabank.co.id
 httpdns.volcengineapi.com
 httpdns.yunxindns.com
 httpdns.zhihu.com
@@ -11953,6 +11956,7 @@ limitlessproxy.com
 limpbit.com
 limpnod.com
 limpvpn.com
+linar.monster
 linbei.net
 lindsay.run
 lindung.pp.ua
@@ -15083,6 +15087,7 @@ proxyturbo.com
 proxyunblocker.net
 proxyunblocker.org
 proxyvpn.eu
+proxyvpn.top
 proxyvpnserver.com
 proxyway.com
 proxyweb.com.es
@@ -15130,6 +15135,7 @@ public-dns.yusaku.uk
 public-is-wonderful.publicvm.com
 public-rdns.com
 public.benzcls.co.uk
+public.deepdns.net
 publicdnsserver.com
 pubproxy.com
 puhr.top
@@ -16776,6 +16782,7 @@ spoilers.pages.dev
 spoken.fun
 spolb.xyz
 sporium.org
+sportp.shop
 sports-vpn.com
 sportsballhub.com
 sportvideo24.ru
@@ -17405,6 +17412,7 @@ test3.net
 test4.adg.siudzinski.net
 test52139.ignorelist.com
 testaghome.meshkov.info
+testazad.ir
 testbs.net
 testdomainname.xyz
 testguard.meexx.de
@@ -17852,6 +17860,7 @@ truf.khaosfallen.tech
 truffled.aukak.workers.dev
 truffled.lol
 truffled.lol.cdn.cloudflare.net
+truffled.lualol.com
 truffled.pages.dev
 trumpvpn.online
 trunklease.com
