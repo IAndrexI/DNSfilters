@@ -1,5 +1,5 @@
 ! Title: DNSfilters Unified Blocklist
-! Updated: 2026-12-30 10:08:20 UTC
+! Updated: 2026-12-31 09:59:19 UTC
 ! Total Rules: 589670
 !
 ||0--4.com^
